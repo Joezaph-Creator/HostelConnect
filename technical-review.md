@@ -97,6 +97,7 @@ Further functional, integration and security testing should be conducted to veri
 This report serves as a technical assessment document and provides recommendations for continued system improvement.
 
 ---
-Prepared by: Joseph
-Role: Lead Developer
-Project: HostelConnect
+
+**Prepared by:** Joseph  
+**Role:** Lead Developer  
+**Project:** HostelConnect
