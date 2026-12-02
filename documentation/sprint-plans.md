@@ -1,190 +1,225 @@
-# HOSTELCONNECT SPRINT PLANS AND PROJECT ACTIVITY SCHEDULE
+# HOSTELCONNECT
+# PROJECT SPRINT PLANS
 
 ## 1. Introduction
 
-HostelConnect follows an Agile development approach to organise project activities into manageable stages. The project is scheduled for eight weeks and divided into three sprints.
+This document presents the sprint plans for the development of HostelConnect, a multi-university web-based student hostel booking system in Ghana.
 
-Each sprint has specific objectives, activities, expected deliverables and review points. This approach allows the team to monitor progress, identify challenges early and improve the system throughout development.
+The project follows an Agile development approach, divided into three sprints over an eight-week development period. Each sprint focuses on specific activities, deliverables, and project milestones.
+
+The purpose of the sprint plans is to organize development activities, monitor progress, manage risks, and ensure that the project meets the lecturer's requirements.
 
 ## 2. Project Scope
 
-The project focuses on four core features:
+HostelConnect focuses on four major functional areas:
 
-1. User Management – registration, authentication and role-based access for students, hostel owners and administrators.
-2. Hostel Discovery – searching, filtering and viewing hostel information, room details and prices.
-3. Room Booking – checking room availability and making semester-based bookings.
-4. Payment and Booking Confirmation – initiating payments through Paystack Sandbox, verifying payment responses and displaying booking status.
+1. User registration and authentication.
+2. Hostel discovery and management.
+3. Student room booking.
+4. Payment processing and booking confirmation.
 
-The system uses PHP and MySQL/MariaDB for its implementation. Paystack Sandbox is used for simulated payment integration.
+The system uses PHP and MySQL for development and Paystack Sandbox for payment integration.
 
 ## 3. Sprint Overview
 
+The project is divided into three main sprints:
+
 | Sprint | Duration | Main Focus |
 |---|---|---|
-| Sprint 1 | Weeks 1–3 | Requirements, planning and project foundation |
-| Sprint 2 | Weeks 4–6 | Core system development and integration |
-| Sprint 3 | Weeks 7–8 | Testing, stabilisation and final submission |
+| Sprint 1 | Weeks 1–3 | Requirements gathering, planning and system design |
+| Sprint 2 | Weeks 4–6 | System development and integration |
+| Sprint 3 | Weeks 7–8 | Testing, documentation and final submission |
 
-## 4. Sprint 1: Requirements, Planning and Foundation
+## 4. Sprint 1: Requirements Gathering and Planning
 
 **Duration:** Weeks 1–3
 
 ### Objectives
-- Understand the problem HostelConnect is intended to solve.
-- Define the system requirements and project scope.
-- Establish the development environment and GitHub repository.
-- Design the initial system structure and database.
 
-### Planned Activities
-- Discuss the problem and identify intended users.
-- Gather and document functional and non-functional requirements.
-- Prepare the Software Requirements Specification (SRS).
-- Identify the system actors and use cases.
-- Develop initial UML and database designs.
-- Create the GitHub repository and agree on contribution procedures.
-- Assign team responsibilities and establish the sprint schedule.
+- Identify the problem the system intends to solve.
+- Gather and analyze system requirements.
+- Define project scope and objectives.
+- Prepare the Software Requirements Specification.
+- Design the system architecture and database.
 
-### Expected Deliverables
-- Approved project scope.
-- Initial SRS document.
-- Use case and database designs.
-- GitHub repository.
-- Initial project schedule and risk register.
+### Activities
 
-## 5. Sprint 2: Core Development and Integration
+1. Identify the challenges students face when searching for hostel accommodation.
+2. Define the goals and objectives of HostelConnect.
+3. Gather functional and non-functional requirements.
+4. Identify the different system users: Students, Hostel Owners and Administrators.
+5. Prepare the Software Requirements Specification (SRS).
+6. Develop the initial database structure.
+7. Prepare system design diagrams.
+8. Create the GitHub repository and establish the project collaboration structure.
+
+### Deliverables
+
+- Project proposal and scope.
+- Software Requirements Specification.
+- Initial database design.
+- Use Case Diagram.
+- Entity Relationship Diagram.
+- Data Flow Diagrams.
+- Initial project repository.
+
+## 5. Sprint 2: System Development and Integration
 
 **Duration:** Weeks 4–6
 
 ### Objectives
-- Implement the main HostelConnect modules.
-- Connect the application to the database.
-- Integrate the external payment sandbox.
-- Ensure that the core features work together.
 
-### Planned Activities
-- Develop user registration, login and role-based access.
-- Implement hostel listing, searching and filtering.
-- Develop room and availability management.
-- Implement semester-based room booking.
-- Integrate Paystack Sandbox for simulated payments.
-- Implement payment verification and booking confirmation.
-- Connect the application modules to the database.
-- Review code changes through GitHub.
+- Develop the main system functionalities.
+- Implement database connectivity.
+- Integrate the different system modules.
+- Implement the external payment service.
 
-### Expected Deliverables
-- Working application modules.
-- Database-connected system.
-- Functional booking workflow.
-- Paystack Sandbox integration.
-- Updated source code in the GitHub repository.
+### Activities
+
+1. Set up the PHP development environment.
+2. Create the MySQL database.
+3. Develop user registration and login functionality.
+4. Implement role-based access control.
+5. Develop hostel registration and management.
+6. Implement hostel and room discovery.
+7. Develop student room booking functionality.
+8. Integrate Paystack Sandbox for payment processing.
+9. Implement booking and payment records.
+10. Conduct initial system checks and resolve development errors.
+
+### Deliverables
+
+- Functional authentication module.
+- Hostel management module.
+- Room booking module.
+- Payment integration.
+- Database-connected web application.
+- Updated GitHub repository.
 
 ## 6. Sprint 3: Testing, Stabilisation and Final Submission
 
 **Duration:** Weeks 7–8
 
 ### Objectives
-- Verify that the system meets its requirements.
-- Identify and resolve defects.
-- Finalise project documentation.
-- Prepare the demonstration and submission materials.
 
-### Planned Activities
-- Conduct functional and integration testing.
-- Test user authentication and role permissions.
-- Test room availability and booking processes.
-- Test semester-based pricing calculations.
-- Test payment responses using Paystack Sandbox.
-- Record test results and resolve identified defects.
-- Review the SRS, UML diagrams, risk register and sprint plans.
-- Prepare the final project report.
-- Prepare the ten-minute system demonstration.
-- Confirm that each team member has contributed to the GitHub repository.
-- Prepare individual reflection submissions.
+- Verify that the system works as expected.
+- Identify and correct errors.
+- Complete project documentation.
+- Prepare the final presentation and demonstration.
 
-### Expected Deliverables
-- Tested and stabilised application.
-- Test plan and test results.
-- Final SRS and UML/design documentation.
-- Updated risk register and sprint plans.
-- Final project report.
-- Ten-minute demonstration.
-- Individual reflections.
+### Activities
+
+1. Conduct functional testing.
+2. Test user authentication and role permissions.
+3. Test hostel and room management.
+4. Test student booking processes.
+5. Test payment integration using the Paystack Sandbox.
+6. Prepare the Software Test Plan and Test Results.
+7. Perform automated testing.
+8. Review and complete the project documentation.
+9. Prepare the risk register and individual reflections.
+10. Organize the final system demonstration and presentation.
+
+### Deliverables
+
+- Completed HostelConnect system.
+- Software Test Plan and Test Results.
+- Automated test evidence.
+- Final SRS and system design documentation.
+- Risk register.
+- Final sprint documentation.
+- Individual reflection reports.
+- Final presentation and system demonstration.
 
 ## 7. Team Roles and Responsibilities
 
-Team responsibilities rotate every three weeks, as required by the project arrangement.
+The project team consists of four members, with each member initially assigned a specific responsibility.
 
-| Role | Main Responsibilities |
-|---|---|
-| Project Manager | Coordinates activities, monitors progress and manages project communication. |
-| Lead Developer | Oversees technical implementation, code quality and system integration. |
-| Tester | Prepares and performs tests, records results and reports defects. |
-| Documentation Lead | Maintains project documentation and ensures that it reflects the system. |
+### 7.1 Initial Team Role Assignments
 
-All members are expected to contribute to the project, communicate progress and participate in reviews.
+| Team Member | Assigned Role | Main Responsibility |
+|---|---|---|
+| Francis | Project Manager | Coordinates activities, monitors progress and manages project communication. |
+| Joseph | Lead Developer | Oversees technical implementation, code quality and system integration. |
+| Clifford | Documentation Lead | Prepares and maintains project documentation. |
+| Prince | Software Tester | Prepares and performs tests, records results and reports defects. |
+
+### 7.2 Role Rotation Requirement
+
+The lecturer's project brief specifies that team roles should rotate every three weeks to encourage shared responsibility and expose members to different aspects of software development.
+
+During the project, the team maintained its original role assignments throughout the development period. Consequently, the planned three-week role rotation was not fully implemented.
+
+The team acknowledges this as a deviation from the original project requirement.
+
+All members are expected to participate in project reviews, support other responsibilities when necessary and contribute to the successful completion of the system.
 
 ## 8. Sprint Monitoring and Control
 
-The team will monitor project progress using the following practices:
+The project team monitored progress through regular communication, task assignments, GitHub activities and reviews of completed work.
 
-- Sprint Planning: Define the tasks and expected outcomes before each sprint.
-- Task Tracking: Monitor assigned tasks and their completion status.
-- GitHub Collaboration: Use commits, branches and pull requests to manage contributions.
-- Code Review: Review changes before integrating them into the main branch.
-- Testing: Verify implemented features and record identified defects.
-- Sprint Review: Evaluate completed work against the sprint objectives.
-- Retrospective: Identify challenges and improvements for the next sprint.
+GitHub was used to:
+
+- Track code contributions.
+- Manage project files.
+- Organize development branches.
+- Review and merge pull requests.
+- Monitor changes made to the project.
+
+Progress was assessed based on the completion of assigned tasks and the availability of expected sprint deliverables.
 
 ## 9. Definition of Done
 
-A task or feature is considered complete when:
+A task or feature was considered completed when:
 
-1. The required functionality has been implemented.
-2. The feature works with the appropriate database components.
-3. Relevant tests have been performed.
-4. Identified critical defects have been addressed.
-5. Changes have been committed to the GitHub repository.
-6. Relevant documentation has been updated.
+1. The required functionality had been implemented.
+2. The feature worked as expected.
+3. Necessary database operations were functioning.
+4. Relevant errors had been identified and addressed.
+5. Changes had been committed to the GitHub repository.
+6. Relevant documentation had been updated.
 
 ## 10. Project Tracking
 
-The team will use GitHub to track project activities, manage source-code contributions and review changes.
+The project used GitHub as its primary version control and collaboration platform.
 
-Task status should be recorded accurately using appropriate descriptions such as:
+The team used repository branches and pull requests to organize contributions and review changes before merging them into the main branch.
 
-- Not Started
-- In Progress
-- Under Review
-- Completed
-- Blocked
+Project progress was also monitored through the completion of documentation, testing activities and assigned responsibilities.
 
-A task should only be marked as completed when its expected output has been delivered and reviewed.
+## 11. Submission Readiness Checklist
 
-## 11. Submission Readiness
+Before final submission, the team reviewed the following requirements:
 
-Before final submission, the team will verify that the following items are available:
-
-- GitHub repository containing contributions from all team members.
-- Final Software Requirements Specification.
-- UML diagrams and design documentation.
-- Test plan and test results, including at least one automated test.
-- Project risk register.
-- Sprint plans.
-- Working system demonstration.
-- Individual one-page reflections linked to at least two course units.
+- [ ] Working HostelConnect web application.
+- [ ] GitHub repository with contributions from team members.
+- [ ] Completed Software Requirements Specification.
+- [ ] UML diagrams and system design documentation.
+- [ ] Software Test Plan and Test Results.
+- [ ] Evidence of at least one automated test.
+- [ ] Risk register.
+- [ ] Sprint plans.
+- [ ] Individual reflection reports.
+- [ ] External service integration.
+- [ ] Final project presentation.
+- [ ] Ten-minute system demonstration.
 
 ## 12. Relationship Between Sprint Plans and Risk Management
 
-The sprint plans and risk register work together to support effective project management.
+The sprint plans helped the team organize development activities and monitor project progress.
 
-The sprint plans organise the work into stages, while the risk register identifies possible challenges that could affect the project.
+Potential risks, including technical challenges, database errors, integration difficulties and limited access to development resources, were considered during project execution.
 
-Risks such as delayed tasks, database inconsistencies, booking conflicts, payment verification problems and GitHub merge conflicts should be monitored throughout the development process.
+The risk register was prepared to identify these challenges and document possible mitigation measures.
 
-When a risk occurs, the team should record the issue, identify its impact and apply the appropriate mitigation strategy.
+Regular reviews and testing activities helped the team identify issues and address them before final submission.
 
 ## 13. Conclusion
 
-The HostelConnect sprint plan provides a structured approach to completing the project within the eight-week development period. Dividing the work into three sprints helps the team organise requirements analysis, system development, testing and final submission.
+The three-sprint approach provided a structured method for planning, developing, testing and documenting HostelConnect.
 
-Continuous communication, GitHub collaboration, testing and documentation updates will support the successful delivery of the HostelConnect system.
+Each sprint contributed to the gradual development of the system, from requirements gathering and system design to implementation, testing and final preparation.
+
+Although the team maintained its original role assignments instead of implementing the planned three-week role rotation, members contributed to the overall development and completion of the project.
+
+The sprint plans served as a guide for coordinating activities, tracking progress and ensuring that the major project deliverables were addressed.
